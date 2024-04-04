@@ -1,7 +1,17 @@
 # Get Started
-This document is only covering the SaaS edition of AIMS, from SOLUM.
+![logo-Solum-400x162-1](https://github.com/aalund/RTSAIMESL/assets/16407224/7c907d95-5a5e-4d09-adaa-a71e141e3420)
 
-To be able to use this integration, you will need have the credentials, for your AIMS SaaS account at hands.
+***
+### This document is only covering the SaaS edition of AIMS, from SOLUM.
+
+### To be able to use this integration, you will need have the credentials, for your AIMS SaaS account at hands.
+
+
+
+
+
+![visuel-header-1920 jpg](https://github.com/aalund/RTSAIMESL/assets/16407224/1a9743a0-65b6-441b-87cb-62dff17fede6)
+
 
 Fill-in AIMS SaaS Domaine (in Europe it is https://eu.common.solumesl.com/).
 
@@ -18,3 +28,7 @@ If he connection is work as expected, a list of all AIMS SaaS versions, will ape
 
 ![image-20240404-132409](https://github.com/aalund/RTSAIMESL/assets/16407224/57998dbc-2793-4553-b337-e356dc431536)
 
+
+***
+
+***
